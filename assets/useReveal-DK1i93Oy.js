@@ -1,0 +1,1 @@
+import{it as e,ot as t}from"./index-BkGVA4CF.js";var n=t(e(),1);function r(e){let t=n.useRef(null);return n.useEffect(()=>{e&&t.current?.querySelector(`[data-id="${CSS.escape(e)}"]`)?.scrollIntoView({block:`start`})},[e]),t}export{r as t};
